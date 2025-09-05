@@ -1,0 +1,31 @@
+event_name,location,time,context,other_factors,actual_probability
+Tech Conference 2024,Downtown Convention Center,2024-06-15 09:00:00,Annual technology conference with 1000 attendees,Previous year had 85% attendance,0.82
+Product Launch,Innovation Hub,2024-07-20 14:00:00,New product launch with press,Similar launches averaged 90% attendance,0.88
+Team Workshop,Training Room A,2024-08-05 10:00:00,Internal team training session,Mandatory attendance required,0.95
+Industry Meetup,Startup Space,2024-08-10 18:00:00,Casual networking event,Free registration with limited seats,0.65
+Virtual Seminar,Online Platform,2024-09-01 15:00:00,Online workshop with interactive sessions,Previous virtual events had 70% attendance,0.73
+Annual Conference,Grand Hotel,2024-10-15 08:00:00,Industry-wide conference,Early bird registration filled,0.91
+Community Event,Local Park,2024-11-01 12:00:00,Outdoor community gathering,Weather dependent event,0.78
+Training Session,Learning Center,2024-11-15 09:00:00,Professional certification training,Paid registration required,0.89
+Holiday Party,Company HQ,2024-12-20 19:00:00,End-of-year celebration,RSVP-based planning,0.85
+Strategy Meeting,Board Room,2025-01-10 10:00:00,Quarterly planning session,Department heads meeting,0.93
+Career Fair,University Campus,2024-09-15 10:00:00,Annual job fair with 50 companies,High student interest historically,0.87
+Startup Pitch,Incubator Space,2024-09-20 16:00:00,10 startups presenting to investors,Invite-only event with waitlist,0.95
+Webinar Series,Virtual Platform,2024-09-25 13:00:00,Three-part educational webinar,Pre-registration exceeded capacity,0.82
+Team Building,Adventure Park,2024-10-01 09:00:00,Outdoor team activities,Weather forecast is favorable,0.88
+Client Meeting,Executive Suite,2024-10-05 11:00:00,Contract renewal discussion,Key stakeholders confirmed,0.97
+Developer Hackathon,Tech Hub,2024-10-10 09:00:00,48-hour coding competition,Prizes worth $10000,0.79
+Sales Training,Regional Office,2024-10-20 14:00:00,New product training for sales team,Quarterly performance review period,0.93
+Industry Panel,Convention Hall,2024-11-05 15:00:00,Expert discussion on market trends,Featured speakers confirmed,0.86
+Workshop Series,Innovation Lab,2024-11-10 10:00:00,Hands-on technical workshops,Limited to 30 participants,0.92
+User Conference,Resort Venue,2024-11-20 08:00:00,Annual user group meeting,Early bird discount offered,0.84
+Charity Gala,Luxury Hotel,2024-12-01 18:00:00,Annual fundraising event,Previous year sold out,0.89
+Security Training,Training Center,2024-12-05 09:00:00,Mandatory security certification,Compliance deadline approaching,0.96
+Product Demo,Customer Site,2024-12-10 14:00:00,New feature demonstration,Decision makers attending,0.91
+Year-End Review,Main Auditorium,2024-12-15 10:00:00,Company performance review,All staff required,0.94
+New Year Kickoff,Conference Center,2025-01-05 09:00:00,Annual planning session,Department participation required,0.92
+Vendor Meeting,Meeting Room B,2025-01-15 13:00:00,Quarterly vendor review,Contract renewal period,0.88
+Customer Forum,Community Center,2025-01-20 11:00:00,Customer feedback session,Gift cards for attendees,0.76
+Employee Training,Learning Hub,2025-02-01 09:00:00,New system training,Mandatory for all departments,0.95
+Market Research,Focus Group Lab,2025-02-05 14:00:00,Product feedback session,Paid participation,0.82
+Leadership Summit,Mountain Resort,2025-02-10 08:00:00,Executive strategy retreat,Company milestone event,0.96
