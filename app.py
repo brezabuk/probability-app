@@ -1,5 +1,4 @@
 import streamlit as st
-from streamlit_mobile import set_mobile_layout
 import pandas as pd
 import numpy as np
 from scipy import stats
@@ -7,9 +6,6 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.preprocessing import MinMaxScaler
 import datetime
 import tensorflow as tf
-
-# Configure mobile-friendly layout
-set_mobile_layout()
 
 # Set page configuration
 st.set_page_config(
@@ -514,47 +510,51 @@ def main():
     with tab2:
         # Display model information
         if 'estimator' in st.session_state:
-        st.write(f"Model Version: {st.session_state.estimator.VERSION}")
-        
-        # Data statistics
-        col1, col2 = st.columns(2)
-        with col1:
-            st.write("Training Data:")
-            st.write(f"- Historical Events: {st.session_state.estimator.model_info['historical_samples']}")
-            st.write(f"- User Feedback: {st.session_state.estimator.model_info['feedback_count']}")
-        
-        with col2:
-            st.write("Model Updates:")
-            st.write(f"- Online Updates: {st.session_state.estimator.model_info['online_updates']}")
-            if st.session_state.estimator.model_info['last_trained']:
-                st.write(f"- Last Updated: {st.session_state.estimator.model_info['last_trained']}")
-        
-        # Show performance metrics if available
-        if len(st.session_state.estimator.model_info['performance_history']['mae']) > 0:
-            st.write("\nModel Performance:")
-            metrics_df = pd.DataFrame({
-                'MAE': st.session_state.estimator.model_info['performance_history']['mae'],
-                'RMSE': st.session_state.estimator.model_info['performance_history']['rmse']
-            })
-            st.line_chart(metrics_df)
+            st.write(f"Model Version: {st.session_state.estimator.VERSION}")
             
-            # Show latest metrics
-            st.write(f"Latest Performance:")
-            st.write(f"- MAE: {metrics_df['MAE'].iloc[-1]:.4f}")
-            st.write(f"- RMSE: {metrics_df['RMSE'].iloc[-1]:.4f}")
+            # Data statistics
+            col1, col2 = st.columns(2)
+            with col1:
+                st.write("Training Data:")
+                st.write(f"- Historical Events: {st.session_state.estimator.model_info['historical_samples']}")
+                st.write(f"- User Feedback: {st.session_state.estimator.model_info['feedback_count']}")
+            
+            with col2:
+                st.write("Model Updates:")
+                st.write(f"- Online Updates: {st.session_state.estimator.model_info['online_updates']}")
+                if st.session_state.estimator.model_info['last_trained']:
+                    st.write(f"- Last Updated: {st.session_state.estimator.model_info['last_trained']}")
+            
+            # Show performance metrics if available
+            if len(st.session_state.estimator.model_info['performance_history']['mae']) > 0:
+                st.write("\nModel Performance:")
+                metrics_df = pd.DataFrame({
+                    'MAE': st.session_state.estimator.model_info['performance_history']['mae'],
+                    'RMSE': st.session_state.estimator.model_info['performance_history']['rmse']
+                })
+                st.line_chart(metrics_df)
+                
+                # Show latest metrics
+                st.write(f"Latest Performance:")
+                st.write(f"- MAE: {metrics_df['MAE'].iloc[-1]:.4f}")
+                st.write(f"- RMSE: {metrics_df['RMSE'].iloc[-1]:.4f}")
 
-    # Input fields
-    location = st.text_input("Location:", "")
-    time = st.text_input("Time:", "")
-    context = st.text_area("Context:", "")
-    other_factors = st.text_area("Other Relevant Factors:", "")
+    with tab1:
+        with st.form("prediction_form"):
+            # Input fields
+            location = st.text_input("Location:", "")
+            time = st.text_input("Time:", "")
+            context = st.text_area("Context:", "")
+            other_factors = st.text_area("Other Relevant Factors:", "")
 
             # Submit button
             submit_button = st.form_submit_button("Calculate Probability", 
                 use_container_width=True)
-            
+        
         if submit_button and any([location, time, context, other_factors]):
-            probability, confidence_interval, model_contributions = calculate_probability(location, time, context, other_factors)
+            probability, confidence_interval, model_contributions = calculate_probability(
+                location, time, context, other_factors
+            )
             
             if probability is not None:
                 st.success(f"The estimated probability is: {probability:.2%}")
@@ -572,46 +572,47 @@ def main():
                     confidence = "Low"
                 st.info(f"Confidence Level: {confidence}")
                 
-                # Display model contributions
-                st.subheader("Model Contributions")
-                col1, col2 = st.columns(2)
+                # Display model contributions in an expander
+                with st.expander("View Model Contributions"):
+                    st.subheader("Model Contributions")
+                    col1, col2 = st.columns(2)
+                    
+                    with col1:
+                        st.write("Individual Model Predictions:")
+                        for model, pred in model_contributions.items():
+                            st.write(f"- {model}: {pred:.2%}")
+                    
+                    with col2:
+                        # Create a bar chart of model predictions
+                        chart_data = pd.DataFrame(
+                            list(model_contributions.values()),
+                            index=list(model_contributions.keys()),
+                            columns=['Probability']
+                        )
+                        st.bar_chart(chart_data)
                 
-                with col1:
-                    st.write("Individual Model Predictions:")
-                    for model, pred in model_contributions.items():
-                        st.write(f"- {model}: {pred:.2%}")
+                # Feedback section in an expander
+                with st.expander("Provide Feedback"):
+                    st.write("Help improve our models by providing the actual probability if known:")
+                    
+                    actual_prob = st.slider("Actual Probability", 0.0, 1.0, probability, 0.01)
+                    if st.button("Submit Feedback"):
+                        if st.session_state.estimator.add_feedback(actual_prob):
+                            st.success("Thank you for your feedback! The models will be updated with this information.")
                 
-                with col2:
-                    # Create a bar chart of model predictions
-                    chart_data = pd.DataFrame(
-                        list(model_contributions.values()),
-                        index=list(model_contributions.keys()),
-                        columns=['Probability']
-                    )
-                    st.bar_chart(chart_data)
-                
-                # Feedback section
-                st.subheader("Provide Feedback")
-                st.write("Help improve our models by providing the actual probability if known:")
-                
-                actual_prob = st.slider("Actual Probability", 0.0, 1.0, 0.5, 0.01)
-                if st.button("Submit Feedback"):
-                    if st.session_state.estimator.add_feedback(actual_prob):
-                        st.success("Thank you for your feedback! The models will be updated with this information.")
-            
-            # Display feature importance info
-            st.subheader("Analysis Details")
-            st.write("Advanced ML Models Used:")
-            st.write("- Random Forest (good for handling non-linear relationships)")
-            st.write("- XGBoost (excellent for capturing complex patterns)")
-            st.write("- Neural Network (deep learning for hidden patterns)")
-            st.write("- Bayesian Model (incorporating prior knowledge)")
-            
-            st.write("\nFactors Analyzed:")
-            st.write("- Location characteristics")
-            st.write("- Temporal patterns (hour, day, month)")
-            st.write("- Context complexity and semantics")
-            st.write("- Historical patterns and trends")
+                # Analysis details in an expander
+                with st.expander("View Analysis Details"):
+                    st.write("Advanced ML Models Used:")
+                    st.write("- Random Forest (good for handling non-linear relationships)")
+                    st.write("- XGBoost (excellent for capturing complex patterns)")
+                    st.write("- Neural Network (deep learning for hidden patterns)")
+                    st.write("- Bayesian Model (incorporating prior knowledge)")
+                    
+                    st.write("\nFactors Analyzed:")
+                    st.write("- Location characteristics")
+                    st.write("- Temporal patterns (hour, day, month)")
+                    st.write("- Context complexity and semantics")
+                    st.write("- Historical patterns and trends")
         else:
             st.warning("Please provide at least one input field.")
 
