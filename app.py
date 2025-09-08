@@ -14,9 +14,6 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="collapsed"
 )
-from tensorflow.keras.models import Sequential
-from tensorflow.keras.layers import Dense, Dropout
-import xgboost as xgb
 from joblib import dump, load
 import os
 import warnings
