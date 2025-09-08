@@ -29,3 +29,122 @@ Customer Forum,Community Center,2025-01-20 11:00:00,Customer feedback session,Gi
 Employee Training,Learning Hub,2025-02-01 09:00:00,New system training,Mandatory for all departments,0.95
 Market Research,Focus Group Lab,2025-02-05 14:00:00,Product feedback session,Paid participation,0.82
 Leadership Summit,Mountain Resort,2025-02-10 08:00:00,Executive strategy retreat,Company milestone event,0.96
+event_name,location,time,context,other_factors,actual_probability
+AI Symposium,Tech Arena,2025-03-05 09:00:00,Academic symposium on AI ethics,Keynote by renowned researcher,0.89
+Marketing Bootcamp,Training Hall B,2025-03-10 10:00:00,Intensive marketing workshop,Limited seats and high demand,0.87
+Investor Briefing,Executive Lounge,2025-03-15 11:00:00,Q1 financial update for investors,Strong quarterly performance,0.94
+Spring Festival,City Square,2025-03-20 12:00:00,Community celebration with food stalls,Weather forecast sunny,0.81
+Remote Onboarding,Virtual Platform,2025-03-25 09:00:00,New employee orientation,All hires required to attend,0.96
+Tech Talk Series,Innovation Theater,2025-03-30 14:00:00,Monthly expert-led tech talks,Popular speaker lineup,0.85
+HR Roundtable,Conference Room C,2025-04-05 10:00:00,Discussion on workplace policies,Mandatory for HR staff,0.92
+Startup Showcase,Incubator Hall,2025-04-10 16:00:00,Startups demo products to public,Open invitation,0.74
+Earth Day Rally,Central Park,2025-04-22 13:00:00,Environmental awareness event,Partnered with local NGOs,0.79
+Coding Bootcamp,Tech Lab,2025-04-25 09:00:00,Week-long coding intensive,Free for students,0.83
+Customer Appreciation Day,Main Lobby,2025-05-01 10:00:00,Thank-you event for loyal customers,Free giveaways and refreshments,0.88
+Board Strategy Retreat,Lakeview Lodge,2025-05-05 08:00:00,Annual board planning retreat,Private event with RSVP,0.97
+UX Design Workshop,Studio Room,2025-05-10 09:00:00,Hands-on design session,Limited to 20 participants,0.91
+Virtual Town Hall,Online Platform,2025-05-15 15:00:00,Company-wide update meeting,CEO presenting,0.93
+Summer Kickoff,Beach Club,2025-06-01 17:00:00,Seasonal celebration,Weather forecast mixed,0.72
+Legal Compliance Training,Training Center,2025-06-05 09:00:00,Mandatory legal update session,Regulatory deadline approaching,0.95
+Tech Awards Night,Grand Ballroom,2025-06-10 19:00:00,Awards ceremony for tech innovators,Formal dress code required,0.86
+Internship Fair,University Hall,2025-06-15 10:00:00,Recruitment event for summer interns,High student turnout expected,0.84
+Sales Kickoff,Regional HQ,2025-06-20 09:00:00,Launch of new sales strategy,All sales reps required,0.94
+Innovation Jam,Creative Space,2025-06-25 13:00:00,Collaborative brainstorming session,Snacks and prizes provided,0.78
+event_name,location,time,context,other_factors,actual_probability
+Green Tech Expo,Sustainability Center,2025-07-01 09:00:00,Exhibition of eco-friendly technologies,Government partnership announced,0.86
+Remote Leadership Training,Online Platform,2025-07-05 10:00:00,Virtual leadership development course,Interactive breakout sessions,0.91
+Summer Internship Orientation,Campus Auditorium,2025-07-10 09:00:00,Welcome session for interns,All interns required,0.97
+Open Mic Night,Community Café,2025-07-15 19:00:00,Local talent showcase,Free entry and social media promotion,0.73
+Data Science Meetup,Tech Loft,2025-07-20 18:00:00,Monthly data science gathering,Guest speaker from top firm,0.84
+Cybersecurity Briefing,Secure Room 4,2025-07-25 14:00:00,Security update for IT staff,Recent breach reported,0.96
+Back-to-School Fair,City Mall,2025-08-01 11:00:00,Family event with school vendors,Weekend scheduling,0.79
+Virtual Product Training,Online Portal,2025-08-05 09:00:00,Training for new software release,Pre-registration required,0.88
+Regional Sales Review,Branch Office,2025-08-10 13:00:00,Quarterly performance review,Sales targets exceeded,0.92
+Hackathon Prep Session,Tech Garage,2025-08-15 10:00:00,Pre-event orientation for coders,Snacks and swag provided,0.81
+Community Cleanup,Beachfront,2025-08-20 08:00:00,Volunteer environmental effort,Local school participation,0.76
+Investor Networking Dinner,Private Club,2025-08-25 19:00:00,Exclusive dinner for investors,Invite-only with RSVP,0.95
+Digital Marketing Summit,Convention Center,2025-09-01 09:00:00,Industry-wide marketing event,Top influencers attending,0.89
+Remote Wellness Workshop,Online Platform,2025-09-05 15:00:00,Virtual mental health session,Free registration,0.83
+Startup Mentorship Day,Incubator Lounge,2025-09-10 10:00:00,One-on-one mentoring for founders,Limited slots available,0.87
+Fall Product Showcase,Retail HQ,2025-09-15 14:00:00,Preview of fall product line,Retail partners invited,0.90
+University Open House,Campus Grounds,2025-09-20 10:00:00,Prospective student event,Free campus tours,0.85
+Remote Coding Challenge,Online Platform,2025-09-25 09:00:00,Timed coding competition,Global participation,0.78
+Team Strategy Session,Meeting Room D,2025-10-01 11:00:00,Departmental planning meeting,All team leads required,0.93
+Customer Success Webinar,Virtual Platform,2025-10-05 13:00:00,Best practices for customer retention,High registration numbers,0.86
+Autumn Festival,City Plaza,2025-10-10 12:00:00,Cultural celebration with food and music,Weekend event,0.82
+Executive Coaching Series,Boardroom West,2025-10-15 09:00:00,Leadership development for executives,Limited to senior staff,0.94
+Remote UX Review,Online Platform,2025-10-20 10:00:00,Live feedback on product design,User panel confirmed,0.88
+Halloween Bash,Company Lounge,2025-10-31 18:00:00,Costume party for employees,Prizes and themed snacks,0.84
+Quarterly Town Hall,Main Auditorium,2025-11-05 09:00:00,Company-wide update,CEO and CFO presenting,0.95
+Tech Career Panel,University Theater,2025-11-10 14:00:00,Industry professionals share insights,High student interest,0.87
+Remote Finance Training,Online Portal,2025-11-15 09:00:00,Training on new budgeting software,Mandatory for finance team,0.93
+Winter Coding Camp,Tech Academy,2025-11-20 10:00:00,Week-long coding bootcamp,Scholarships available,0.81
+Thanksgiving Potluck,Company Cafeteria,2025-11-25 12:00:00,Employee-organized lunch,Optional attendance,0.77
+Remote Legal Briefing,Online Platform,2025-12-01 09:00:00,Legal updates for compliance officers,New regulations announced,0.94
+Holiday Market,Community Hall,2025-12-05 11:00:00,Local vendors and crafts,Indoor venue secured,0.80
+Remote Year-End Wrap-Up,Virtual Platform,2025-12-15 15:00:00,Final company update of the year,All departments invited,0.92
+New Year Planning Retreat,Mountain Lodge,2026-01-05 08:00:00,Strategic planning for leadership,Private RSVP event,0.96
+Remote Product Feedback,Online Portal,2026-01-10 10:00:00,User feedback session,Gift cards for participants,0.85
+Winter Wellness Fair,Company HQ,2026-01-15 11:00:00,Health and wellness booths,Free flu shots offered,0.83
+Remote Team Sync,Virtual Platform,2026-01-20 09:00:00,Weekly team check-in,Recurring calendar invite,0.91
+Startup Legal Workshop,Incubator Space,2026-01-25 14:00:00,Legal basics for entrepreneurs,Free for registered startups,0.88
+Remote Innovation Roundtable,Online Platform,2026-02-01 10:00:00,Virtual brainstorming session,Cross-functional teams invited,0.90
+event_name,location,time,context,other_factors,actual_probability
+AI Ethics Panel,Tech Forum Hall,2026-02-05 14:00:00,Discussion on ethical AI use,Panel includes top researchers,0.88
+Remote Team Retrospective,Online Platform,2026-02-10 10:00:00,Sprint review and feedback session,Recurring monthly meeting,0.92
+Startup Pitch Finals,Innovation Arena,2026-02-15 16:00:00,Final round of startup competition,Judges from VC firms,0.94
+Spring Coding Sprint,Tech Garage,2026-02-20 09:00:00,Weekend coding challenge,Free pizza and prizes,0.79
+Remote HR Compliance,Virtual Portal,2026-02-25 09:00:00,Policy update for HR teams,Mandatory attendance,0.95
+Women in Tech Meetup,Community Hub,2026-03-01 18:00:00,Networking event for women in tech,Free drinks and panel talk,0.83
+Remote Product Roadmap,Online Platform,2026-03-05 11:00:00,Preview of upcoming features,CEO presenting,0.91
+Spring Career Fair,University Gym,2026-03-10 10:00:00,Recruitment event for students,Over 60 companies attending,0.86
+Remote DevOps Training,Online Portal,2026-03-15 09:00:00,Technical training for engineers,Pre-work required,0.89
+Startup Legal Clinic,Incubator Lounge,2026-03-20 14:00:00,Free legal advice for founders,Limited slots available,0.82
+Remote Marketing Sync,Virtual Platform,2026-03-25 10:00:00,Monthly marketing alignment call,All regions invited,0.90
+Spring Hackathon,Tech Loft,2026-04-01 09:00:00,48-hour coding event,Open to public,0.78
+Remote Budget Review,Online Platform,2026-04-05 09:00:00,Quarterly finance check-in,All managers required,0.93
+Startup Demo Day,Innovation Hall,2026-04-10 13:00:00,Founders pitch to investors,RSVP-only,0.96
+Remote UX Workshop,Online Portal,2026-04-15 10:00:00,Design thinking session,Interactive format,0.87
+Earth Day Celebration,City Park,2026-04-22 12:00:00,Environmental awareness event,Partnered with schools,0.81
+Remote Security Briefing,Online Platform,2026-04-25 09:00:00,Cybersecurity update,Recent phishing attempt reported,0.94
+Spring Product Launch,Main Auditorium,2026-05-01 14:00:00,New product reveal,Press invited,0.88
+Remote Sales Kickoff,Virtual Platform,2026-05-05 09:00:00,Launch of new sales strategy,All sales reps required,0.92
+Startup Networking Brunch,Incubator Café,2026-05-10 11:00:00,Informal founder meetup,Free coffee and pastries,0.76
+Remote Engineering Sync,Online Portal,2026-05-15 10:00:00,Weekly engineering update,Recurring invite,0.91
+Summer Internship Fair,Campus Center,2026-05-20 10:00:00,Recruitment for summer interns,High student interest,0.85
+Remote Product Feedback,Online Platform,2026-05-25 09:00:00,User feedback session,Gift cards offered,0.86
+Startup Growth Panel,Tech Theater,2026-06-01 14:00:00,Discussion on scaling startups,VCs and founders attending,0.89
+Remote Legal Update,Online Portal,2026-06-05 09:00:00,Policy changes for legal team,Mandatory attendance,0.94
+Summer Kickoff Party,Company Rooftop,2026-06-10 17:00:00,Seasonal celebration,Weather forecast sunny,0.83
+Remote Strategy Session,Virtual Platform,2026-06-15 10:00:00,Quarterly planning meeting,Executives presenting,0.93
+Startup Hiring Mixer,Incubator Space,2026-06-20 18:00:00,Recruitment event for startups,Free drinks and resume reviews,0.80
+Remote Design Review,Online Platform,2026-06-25 10:00:00,Live feedback on UI/UX,Design team required,0.89
+Tech Innovation Forum,Convention Center,2026-07-01 09:00:00,Industry-wide tech conference,Keynote by top CEO,0.91
+Remote HR Town Hall,Online Portal,2026-07-05 09:00:00,HR policy updates,Live Q&A included,0.92
+Startup Showcase Night,Innovation Hub,2026-07-10 18:00:00,Demo night for new startups,Open to public,0.84
+Remote Finance Sync,Virtual Platform,2026-07-15 10:00:00,Monthly finance alignment,All departments invited,0.90
+Summer Coding Camp,Tech Academy,2026-07-20 09:00:00,Week-long coding bootcamp,Scholarships available,0.82
+Remote Marketing Workshop,Online Portal,2026-07-25 10:00:00,Training on new tools,Interactive format,0.88
+Startup Roundtable,Incubator Lounge,2026-08-01 14:00:00,Founder discussion group,Invite-only,0.87
+Remote Compliance Training,Online Platform,2026-08-05 09:00:00,Mandatory compliance session,New regulations announced,0.95
+Summer Festival,City Square,2026-08-10 12:00:00,Outdoor community event,Weather dependent,0.79
+Remote Product Demo,Online Portal,2026-08-15 10:00:00,Live demo of new features,Customer Q&A included,0.89
+Startup Mentorship Panel,Tech Loft,2026-08-20 13:00:00,Advice from experienced founders,Free registration,0.86
+Remote Team Building,Virtual Platform,2026-08-25 10:00:00,Online team bonding activities,Games and breakout rooms,0.84
+Fall Career Fair,University Hall,2026-09-01 10:00:00,Job fair for students,Over 70 companies attending,0.87
+Remote Engineering Workshop,Online Portal,2026-09-05 09:00:00,Technical deep dive,Pre-work required,0.91
+Startup Pitch Practice,Incubator Space,2026-09-10 14:00:00,Mock pitch session,Feedback from mentors,0.83
+Remote Leadership Sync,Virtual Platform,2026-09-15 10:00:00,Monthly leadership alignment,Executives attending,0.92
+Fall Hackathon,Tech Garage,2026-09-20 09:00:00,Weekend coding challenge,Open registration,0.80
+Remote Legal Briefing,Online Portal,2026-09-25 09:00:00,Legal updates for staff,New compliance rules,0.94
+Startup Culture Night,Innovation Café,2026-10-01 18:00:00,Cultural exchange for founders,Live music and food,0.78
+Remote Product Strategy,Online Platform,2026-10-05 10:00:00,Planning for next quarter,All PMs invited,0.90
+Tech Leadership Summit,Grand Hotel,2026-10-10 09:00:00,Executive strategy retreat,Private RSVP event,0.96
+Remote UX Sync,Virtual Portal,2026-10-15 10:00:00,Monthly design alignment,Design leads attending,0.89
+Startup Legal Roundtable,Incubator Lounge,2026-10-20 14:00:00,Legal Q&A for founders,Free for members,0.85
+Remote Finance Workshop,Online Platform,2026-10-25 09:00:00,Budgeting and forecasting training,Interactive format,0.88
+Autumn Celebration,Company HQ,2026-11-01 12:00:00,Seasonal employee event,RSVP required,0.82
+Remote Marketing Sync,Virtual Platform,2026-11-05 10:00:00,Monthly marketing update,All regions invited,0.91
+Startup Pitch Showcase,Tech Theater,2026-11-10 13:00:00,Final pitch round,Judges confirmed,0.94
+Remote HR Workshop,Online Portal,2026-11-15 09:00:00,Training on new HR tools,Mandatory for HR staff,0.93
+Winter Coding Sprint,Tech Loft,2026-11-20 09:00

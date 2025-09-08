@@ -16,14 +16,37 @@ class ProbabilityEstimator:
             }
         }
         
-        # Load pre-trained models
-        models_dir = Path('models')
-        self.models = {
-            'neural_network': joblib.load(models_dir / 'nn_model.keras'),
-            'random_forest': joblib.load(models_dir / 'rf_model.joblib'),
-            'xgboost': joblib.load(models_dir / 'xgb_model.joblib')
-        }
-        self.scaler = joblib.load(models_dir / 'scaler.joblib')
+        # Initialize empty models
+        self.models = {}
+        self.scaler = None
+        
+        try:
+            # Load pre-trained models
+            models_dir = Path('models')
+            if models_dir.exists():
+                # Try loading each model separately
+                model_files = {
+                    'neural_network': 'nn_model.keras',
+                    'random_forest': 'rf_model.joblib',
+                    'xgboost': 'xgb_model.joblib'
+                }
+                
+                for model_name, file_name in model_files.items():
+                    try:
+                        model_path = models_dir / file_name
+                        if model_path.exists():
+                            self.models[model_name] = joblib.load(model_path)
+                    except Exception as e:
+                        print(f"Warning: Could not load {model_name} model: {e}")
+                
+                try:
+                    scaler_path = models_dir / 'scaler.joblib'
+                    if scaler_path.exists():
+                        self.scaler = joblib.load(scaler_path)
+                except Exception as e:
+                    print(f"Warning: Could not load scaler: {e}")
+        except Exception as e:
+            print(f"Warning: Error accessing models directory: {e}")
     
     def add_feedback(self, actual_probability):
         """Add user feedback and update models if needed"""

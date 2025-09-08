@@ -6,6 +6,10 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.preprocessing import MinMaxScaler
 import datetime
 import tensorflow as tf
+from tensorflow import keras
+from keras.models import Sequential
+from keras.layers import Dense, Dropout
+import xgboost as xgb
 
 # Set page configuration
 st.set_page_config(
